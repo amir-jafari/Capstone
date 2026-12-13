@@ -22,7 +22,8 @@
 | Spring 2025 | 8 | 4 | 4 | — | — |
 | Fall 2025 | 2 | 1 | 1 | — | — |
 | Spring 2026 | 5 | — | 5 | — | — |
-| **Total** | **25** | **12** | **10** | **2** | **1** |
+| Fall 2026 | 7 | — | 7 | — | — |
+| **Total** | **32** | **12** | **17** | **2** | **1** |
 
 ---
 
@@ -210,6 +211,50 @@
 🔄 **Under Review**
 
 **Group 6** — [Forecasting of Energy Prices Using Economic Indicators and GDELT Derived News Signals](https://github.com/AswinBalajiTR/spring-2026-group6)  
+🔄 **Under Review**
+
+</details>
+
+---
+
+<details>
+<summary><h2>Fall 2026</h2>
+<p>7 Projects &nbsp;·&nbsp; 🔄 7 Under Review</p>
+</summary>
+
+<br>
+
+<table>
+  <tr>
+    <td align="center"><strong>7</strong><br><sub>Total Projects</sub></td>
+    <td align="center"><strong>0</strong><br><sub>✅ Published</sub></td>
+    <td align="center"><strong>0</strong><br><sub>📦 Packages</sub></td>
+    <td align="center"><strong>7</strong><br><sub>🔄 Under Review</sub></td>
+    <td align="center"><strong>0</strong><br><sub>⏳ Pending</sub></td>
+  </tr>
+</table>
+
+<br>
+
+**Group 1** — [FactAgent-Bench: Orchestrate or Train? Factual Consistency of Small Open-Weight Language Models under Multi-Agent Topologies and Reinforcement Learning](https://github.com/sameerbatra1/fall-2026-group1)  
+🔄 **Under Review**
+
+**Group 2** — [Exploring Applications for the Montandon Global Crisis Data Bank (American Red Cross)](https://github.com/jbugli-NJ/fall-2026-group2)  
+🔄 **Under Review** · 📝 [Medium article →](https://medium.com/@jeongmin.an/where-does-data-fall-short-in-disaster-planning-can-news-weather-and-shaking-data-fill-the-gaps-4a92b417225b)
+
+**Group 3** — [Adopt or Retain? Testing Sparse Autoencoder Features as Explanations of Feedback Uptake in a Language Model](https://github.com/Jschechter18/fall-2026-group3)  
+🔄 **Under Review**
+
+**Group 4** — [SAE Faithfulness: Does Accurate Sparse-Autoencoder Reconstruction Preserve the Information and Behaviour of the Original Language Model?](https://github.com/Fall2026group4/fall-2026-group4)  
+🔄 **Under Review**
+
+**Group 5** — [Where Do Accurate CNNs Fail? Post-Training Analysis and Novelty Detection Using Neural Network Self-Organizing Maps](https://github.com/nazishatta/fall-2026-group5)  
+🔄 **Under Review**
+
+**Group 6** — [WM-Concord: Do World Model Diagnostics Agree with Each Other, and Which One Predicts Fragility?](https://github.com/nik-hill-323/fall-2026-group6)  
+🔄 **Under Review**
+
+**Group 7** — [SynthAug-Bench: When Do Diffusion-Generated Images Help Few-Shot Image Classifiers?](https://github.com/mayur212626/fall-2026-group7)  
 🔄 **Under Review**
 
 </details>
